@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--browser",
+        "chrome",
+        "--isolated",
+        "--viewport-size",
+        "1920,1080",
+        "--output-dir",
+        ".playwright-mcp"
+      ]
+    },
+    "oracle": {
+      "command": "sh",
+      "args": [
+        "-c",
+        "exec \"$(ls -d \"$HOME\"/.vscode/extensions/oracle.sql-developer-*/dbtools/sqlcl/bin/sql | sort -V | tail -1)\" -mcp"
+      ]
+    }
+  }
+}
